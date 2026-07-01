@@ -40,3 +40,5 @@
 - 十进制度数：`39.9042, 116.4074`
 - 度分秒：`39°54'15"N, 116°24'27"E`
 - 简写 DMS：`39 54 15 N, 116 24 27 E`
+<img width="1804" height="1172" alt="image" src="https://github.com/user-attachments/assets/4d258bac-2a45-4e56-9d6e-f619424d6463" />
+
